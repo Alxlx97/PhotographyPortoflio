@@ -1,14 +1,14 @@
 ﻿export default function Footer() {
     return (
-        <footer className="border-t border-[#2a2a2a] pt-16 pb-8">
+        <footer className="border-t border-[#2a2a2a] pt-8 pb-8">
             <div className="flex justify-around mt-8 mb-1">
                 <p className="font-mono text-white">
                     Copyright © Alex Lemieux photography 2026 All rights reserved.
                 </p>
                 <div>
                     <a href="https://www.instagram.com/alxlemieux/"
-                           className="flex justify-around font-mono-custom text-xs tracking-[.15em] uppercase text-white hover:border border-white
-                               transition-colors" target="_blank" rel="noreferrer">
+                        className="flex justify-around font-mono-custom text-xs tracking-[.15em] uppercase text-white
+                               transition-colors no-underline hover:underline" target="_blank" rel="noreferrer">
                             Instagram
                             <span className="[&>svg]:h-5 [&>svg]:w-5">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16"

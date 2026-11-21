@@ -6,9 +6,9 @@ export default function Contact() {
                 <h2>Contact</h2>
                 <div className="pt-4">
                     <p>Email me: <a href="mailto:alexandrelemieux.creativeworks@gmail.com" target="_blank"
-                                    rel="noreferrer" className="text-white">alexandrelemieux.creativeworks@gmail.com"</a></p>
+                                    rel="noreferrer" className="text-white no-underline hover:underline">alexandrelemieux.creativeworks@gmail.com</a></p>
                     <p>Follow me on Instagram: <a href="https://www.instagram.com/alxlemieux/" target="_blank"
-                                                  rel="noreferrer" className="text-white">https://www.instagram.com/alxlemieux/</a></p>
+                                                  rel="noreferrer" className="text-white no-underline hover:underline">https://www.instagram.com/alxlemieux/</a></p>
                 </div>
             </div>
         </div>  
