@@ -1,7 +1,8 @@
 export default function Contact() {
     return (
         <>
-            <div className="pb-8">
+        <div id="contact">
+            <div className="pt-8 pb-8">
                 <h2>Contact</h2>
                 <div className="pt-4">
                     <p>Email me: <a href="mailto:alexandrelemieux.creativeworks@gmail.com" target="_blank"
@@ -10,6 +11,7 @@ export default function Contact() {
                                                   rel="noreferrer" className="text-white">https://www.instagram.com/alxlemieux/</a></p>
                 </div>
             </div>
+        </div>  
         </>
-    )
+    );
 }

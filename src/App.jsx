@@ -1,21 +1,19 @@
-import {BrowserRouter, Routes, Route} from "react-router-dom";
-import Home from "./pages/Home";
-import Header from "./components/Header.jsx";
-import About from "./pages/About";
-import Contact from "./pages/Contact";
-import Footer from "./components/Footer.jsx";
-import './index.css'
+import Header from "./components/Header";
+import About from "./components/About";
+import Gallery from "./components/Gallery";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 export default function App() {
-    return (
-        <BrowserRouter>
-            <Header />
-            <Routes>
-                <Route path="/" element={<Home/>}/>
-                <Route path="/about" element={<About/>}/>
-                <Route path="/contact" element={<Contact/>}/>
-            </Routes>
-            <Footer/>
-        </BrowserRouter>
-    );
+  return (
+    <>
+      <Header/>
+      <main>
+        <About/>
+        <Gallery/>
+        <Contact/>
+      </main>
+      <Footer/>
+    </>
+  );
 }

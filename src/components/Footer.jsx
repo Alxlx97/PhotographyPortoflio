@@ -1,9 +1,9 @@
 ﻿export default function Footer() {
     return (
-        <footer className="border-t border-[#2a2a2a] pt-8 pb-8">
-            <div className="flex justify-around">
+        <footer className="border-t border-[#2a2a2a] pt-16 pb-8">
+            <div className="flex justify-around mt-8 mb-1">
                 <p className="font-mono text-white">
-                    Copyright © Alex Lemieux 2026 All rights reserved.
+                    Copyright © Alex Lemieux photography 2026 All rights reserved.
                 </p>
                 <div>
                     <a href="https://www.instagram.com/alxlemieux/"

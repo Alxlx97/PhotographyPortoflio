@@ -1,16 +1,19 @@
-﻿import { Link } from "react-router-dom";
+﻿const navLinks = [
+  { key: "about", label: "About", href: "#about" },
+  { key: "gallery", label: "Gallery", href: "#gallery" },
+  { key: "contact", label: "Contact", href: "#contact" },
+];
 
 export default function Navbar() {
-    return (
-        <nav>
-            <div className="navbar navbar-dark bg-dark flex justify-around align-items-center">
-                <div>
-                    <Link className="text-white" to="/about">About</Link>
-                </div>
-                <div className="w-[5%]">
-                    <Link className="text-white" to="/contact">Contact</Link>
-                </div>
-            </div>
-        </nav>
-    );
+  return (
+    <nav className="flex justify-around p-2">
+      <ul className="flex gap-6 list-none m-0">
+        {navLinks.map((link) => (
+          <li key={link.key}>
+            <a href={link.href}>{link.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
 }
