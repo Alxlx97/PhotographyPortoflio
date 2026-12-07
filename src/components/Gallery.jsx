@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <>
       <section ref={ref} className="fade-up">
-        <div id="gallery" className="pt-32 md:pt-96 pb-8">
+        <div id="gallery" className="pt-12 pb-8">
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             <div className="aspect-square overflow-hidden rounded-lg">
               <img
