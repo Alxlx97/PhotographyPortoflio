@@ -4,7 +4,7 @@ export default function Header() {
     return (
         <div>
             <div className="flex justify-between items-center mb-8">
-                <h1>Alex Lemieux</h1>
+                <h1 className="bg-black text-white p-4">Alex Lemieux</h1>
                 <NavBar />
             </div>
         </div>

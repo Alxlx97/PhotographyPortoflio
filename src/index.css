@@ -29,6 +29,16 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
+
+.roboto-<uniquifier> {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
   @media (max-width: 1024px) {
     font-size: 16px;
   }
@@ -59,7 +69,6 @@ body {
 }
 
 #root {
-  width: 1705px;
   max-width: 100%;
   margin: 0 auto;
   text-align: center;
@@ -112,3 +121,29 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+a {
+  text-decoration: underline;
+  text-decoration-thickness: 0.1em;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.15em;
+  transition: text-decoration-color 300ms, text-underline-offset 300ms;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
+  text-underline-offset: 0.25em;
+}
+
+
+@layer utilities {
+    .fade-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+} 

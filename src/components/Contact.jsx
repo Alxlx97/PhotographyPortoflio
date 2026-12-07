@@ -1,17 +1,38 @@
+import useFadeIn from "../hooks/useFadeIn";
+
 export default function Contact() {
-    return (
-        <>
+  const ref = useFadeIn();
+  return (
+    <>
+      <section ref={ref} className="fade-up">
         <div id="contact">
-            <div className="pt-8 pb-8">
-                <h2>Contact</h2>
-                <div className="pt-4">
-                    <p>Email me: <a href="mailto:alexandrelemieux.creativeworks@gmail.com" target="_blank"
-                                    rel="noreferrer" className="text-white no-underline hover:underline">alexandrelemieux.creativeworks@gmail.com</a></p>
-                    <p>Follow me on Instagram: <a href="https://www.instagram.com/alxlemieux/" target="_blank"
-                                                  rel="noreferrer" className="text-white no-underline hover:underline">https://www.instagram.com/alxlemieux/</a></p>
-                </div>
+          <div className="pt-48 pb-8">
+            <h2 className="bg-black text-white p-2 w-fit mx-auto">Contact</h2>
+            <div className="pt-4 space-y-2">
+              <p className="bg-black text-white p-2 w-fit mx-auto">
+                Email me:{" "}
+                <a
+                  href="mailto:alexandrelemieux.creativeworks@gmail.com"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  alexandrelemieux.creativeworks@gmail.com
+                </a>
+              </p>
+              <p className="bg-black text-white p-2 w-fit mx-auto">
+                Follow me on Instagram:{" "}
+                <a
+                  href="https://www.instagram.com/alxlemieux/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://www.instagram.com/alxlemieux/
+                </a>
+              </p>
             </div>
-        </div>  
-        </>
-    );
+          </div>
+        </div>
+      </section>
+    </>
+  );
 }

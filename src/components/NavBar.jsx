@@ -10,7 +10,7 @@ export default function Navbar() {
       <ul className="flex gap-6 list-none m-0">
         {navLinks.map((link) => (
           <li key={link.key}>
-            <a className="text-white no-underline hover:underline" href={link.href}>{link.label}</a>
+            <a className="inline-block bg-black p-2 text-white" href={link.href}>{link.label}</a>
           </li>
         ))}
       </ul>
