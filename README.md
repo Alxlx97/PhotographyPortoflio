@@ -8,7 +8,7 @@ https://photography-portoflio-rho.vercel.app/
 
 ## About
 
-This project combines my interest in photography and web development. It was created to showcase my photographs while improving my frontend development skills and gaining practical experience with production deployments.
+This project combines my interest in photography and web development. It was created to showcase my photographs while improving my React skills.
 
 ## Features
 
