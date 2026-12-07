@@ -1,7 +1,7 @@
 ﻿export default function Footer() {
     return (
         <footer className="border-t border-[#2a2a2a] pt-8 pb-8">
-            <div className="flex justify-around items-center mt-8 mb-1">
+            <div className="flex flex-col md:flex-row gap-4 justify-around items-center mt-8 mb-1 px-4">
                 <p className=" bg-black text-white p-4">
                     Copyright © Alex Lemieux photography 2026 All rights reserved.
                 </p>
