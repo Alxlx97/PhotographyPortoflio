@@ -2,7 +2,11 @@
 
 A modern photography portfolio website designed to showcase my photography through a clean, minimalist and visually focused interface.
 
-## About the Project
+## Live Demo
+
+https://photography-portoflio-rho.vercel.app/
+
+## About
 
 This project combines my interest in photography and web development. It was created to showcase my photographs while improving my frontend development skills and gaining practical experience with production deployments.
 
@@ -12,14 +16,11 @@ This project combines my interest in photography and web development. It was cre
 - Clean and minimalist design
 - Modern web interface
 
-## Technologies Used
+## Tech Stack
 
 - React
+- Vite
 - Tailwind CSS
-
-## Live Demo
-
-https://photography-portoflio-rho.vercel.app/
 
 ## Installation
 
