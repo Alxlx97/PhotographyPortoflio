@@ -30,7 +30,7 @@ export default function Home() {
             </div>
             <div className="aspect-square overflow-hidden rounded-lg">
               <img
-                src="src/assets/images/palmtress.jpg"
+                src="src/assets/images/palmTrees.jpg"
                 alt="Picture of Palm trees"
                 className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
               />
