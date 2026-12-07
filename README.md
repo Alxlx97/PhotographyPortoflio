@@ -1,16 +1,65 @@
-# React + Vite
+# Photography Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern photography portfolio website designed to showcase my photography through a clean, minimalist and visually focused interface.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project combines my interest in photography and web development. It was created to showcase my photographs while improving my frontend development skills and gaining practical experience with production deployments.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Photography gallery
+- Clean and minimalist design
+- Modern web interface
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Tailwind CSS
+
+## Live Demo
+
+https://photography-portoflio-rho.vercel.app/
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Alxlx97/PhotographyPortoflio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd PhotographyPortoflio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+
+---
+
+Built with creativity, curiosity and a passion for photography.
