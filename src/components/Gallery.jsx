@@ -4,9 +4,9 @@ export default function Home() {
   const ref = useFadeIn();
   return (
     <>
-      <section ref={ref} className="fade-up">
-        <div id="gallery" className="pt-60 pb-8">
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <section>
+        <div id="gallery" className="pt-8 md:pt-48 lg:pt-80 pb-8">
+          <div ref={ref} className="fade-up grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             <div className="aspect-square overflow-hidden rounded-lg">
               <img
                 src="/images/2TowersSD.jpg"

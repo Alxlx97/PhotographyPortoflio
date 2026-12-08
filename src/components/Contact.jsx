@@ -4,9 +4,10 @@ export default function Contact() {
   const ref = useFadeIn();
   return (
     <>
-      <section ref={ref} className="fade-up">
+      <section>
         <div id="contact">
           <div className="pt-24 md:pt-48 pb-8 px-4">
+            <div ref={ref} className="fade-up">
             <h2 className="bg-black text-white p-2 w-fit mx-auto">Contact</h2>
             <div className="pt-4 space-y-2">
               <p className="bg-black text-white p-2 w-fit max-w-full mx-auto break-words">
@@ -31,6 +32,7 @@ export default function Contact() {
                   https://www.instagram.com/alxlemieux/
                 </a>
               </p>
+            </div>
             </div>
           </div>
         </div>
